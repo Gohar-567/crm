@@ -157,3 +157,24 @@ export default function CreateItem({ config, CreateForm }) {
       dispatch(erp.resetAction({ actionType: 'create' }));
       setSubTotal(0);
       setOfferSubTotal(0);
+  };
+
+  return (
+    <>
+      <PageHeader
+        onBack={() => {
+          navigate(`/${entity.toLowerCase()}`);
+        }}
+        backIcon={<ArrowLeftOutlined />}
+        title={translate('New')}
+        ghost={false}
+        tags={<Tag>{translate('Draft')}</Tag>}
+        // subTitle="This is create page"
+        extra={[
+          <Button
+            key={`${uniqueId()}`}
+            onClick={() => navigate(`/${entity.toLowerCase()}`)}
+            icon={<CloseCircleOutlined />}
+          >
+            {translate('Cancel')}
+          </Button>,
