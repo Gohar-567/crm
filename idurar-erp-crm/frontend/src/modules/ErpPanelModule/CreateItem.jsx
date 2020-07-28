@@ -178,3 +178,21 @@ export default function CreateItem({ config, CreateForm }) {
           >
             {translate('Cancel')}
           </Button>,
+import { useNavigate } from 'react-router-dom';
+
+function SaveForm({ form }) {
+  const translate = useLanguage();
+  const handelClick = () => {
+    form.submit();
+  };
+
+  return (
+    <Button onClick={handelClick} type="primary" icon={<PlusOutlined />}>
+      {translate('Save')}
+    </Button>
+  );
+}
+
+export default function CreateItem({ config, CreateForm }) {
+  const translate = useLanguage();
+  const dispatch = useDispatch();
