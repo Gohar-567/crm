@@ -107,3 +107,19 @@ export default function UpdatePayment({ config, currentInvoice }) {
 
   const { isLoading, isSuccess } = useSelector(selectUpdatedItem);
 
+  const [form] = Form.useForm();
+
+  const [maxAmount, setMaxAmount] = useState(0);
+
+  useEffect(() => {
+    if (currentInvoice) {
+      const { credit, total, discount, amount } = currentInvoice;
+
+      setMaxAmount(
+        calculate.sub(calculate.sub(total, discount), calculate.sub(calculate.sub(credit, amount)))
+      );
+      const newInvoiceValues = { ...currentInvoice };
+      if (newInvoiceValues.date) {
+        newInvoiceValues.date = dayjs(newInvoiceValues.date);
+      }
+      form.setFieldsValue(newInvoiceValues);
