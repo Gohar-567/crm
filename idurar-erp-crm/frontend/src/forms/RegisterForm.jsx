@@ -125,3 +125,28 @@ export default function RegisterForm({ userLocation }) {
             required: true,
           },
           ({ getFieldValue }) => ({
+          defaultOpen={false}
+          optionFilterProp="children"
+          filterOption={(input, option) =>
+            (option?.label ?? '').toLowerCase().includes(input.toLowerCase())
+          }
+          filterSort={(optionA, optionB) =>
+            (optionA?.label ?? '').toLowerCase().startsWith((optionB?.label ?? '').toLowerCase())
+          }
+          style={{
+            width: '100%',
+          }}
+          size="large"
+        >
+          {countryList.map((language) => (
+            <Select.Option
+              key={language.value}
+              value={language.value}
+              label={translate(language.label)}
+            >
+              {language?.icon && language?.icon + ' '}
+              {translate(language.label)}
+            </Select.Option>
+          ))}
+        </Select>
+      </Form.Item>
