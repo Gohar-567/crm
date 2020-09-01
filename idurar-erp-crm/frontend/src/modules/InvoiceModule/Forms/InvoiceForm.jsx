@@ -300,3 +300,22 @@ function LoadInvoiceForm({ subTotal = 0, current = null }) {
               ]}
             ></Select>
           </Form.Item>
+        </Col>
+        <Col className="gutter-row" span={3}>
+          <Form.Item
+            label={translate('year')}
+            name="year"
+            initialValue={currentYear}
+            rules={[
+              {
+                required: true,
+              },
+            ]}
+          >
+            <InputNumber style={{ width: '100%' }} />
+          </Form.Item>
+        </Col>
+
+        <Col className="gutter-row" span={5}>
+          <Form.Item
+            label={translate('status')}
