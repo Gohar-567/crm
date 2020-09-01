@@ -304,3 +304,18 @@ function LoadQuoteForm({ subTotal = 0, current = null }) {
       const { taxRate = 0, year, number } = current;
       setTaxRate(taxRate / 100);
       setCurrentYear(year);
+              redirectLabel={'Add New Client'}
+              withRedirect
+              urlToRedirect={'/customer'}
+            />
+          </Form.Item>
+        </Col>
+        <Col className="gutter-row" span={5}>
+          <Form.Item
+            label={translate('number')}
+            name="number"
+            initialValue={lastNumber}
+            rules={[
+              {
+                required: true,
+              },
