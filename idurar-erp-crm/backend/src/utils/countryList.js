@@ -850,3 +850,26 @@ const listTimeZones = [
   },
   {
     code: 'FI',
+  },
+  {
+    code: 'CI',
+    countryName: 'Côte d’Ivoire',
+    timeZones: ['Africa/Abidjan'],
+  },
+  {
+    code: 'HR',
+    countryName: 'Croatia',
+    timeZones: ['Europe/Zagreb'],
+  },
+  {
+    code: 'CU',
+    countryName: 'Cuba',
+    timeZones: ['America/Havana'],
+  },
+  {
+    code: 'CZ',
+    countryName: 'Czech Republic',
+    timeZones: ['Europe/Prague'],
+  },
+  {
+    code: 'DK',
