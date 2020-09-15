@@ -92,3 +92,20 @@ export default function AdminForm({ isUpdateForm = false }) {
     </>
   );
 }
+        rules={[
+          {
+            required: true,
+          },
+        ]}
+      >
+        <Input autoComplete="off" />
+      </Form.Item>
+      <Form.Item
+        label={translate('last Name')}
+        name="surname"
+        rules={[
+          {
+            required: true,
+          },
+        ]}
+      >
