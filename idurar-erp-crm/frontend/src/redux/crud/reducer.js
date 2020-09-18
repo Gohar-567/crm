@@ -111,3 +111,20 @@ const crudReducer = (state = INITIAL_STATE, action) => {
         },
       };
     case actionTypes.REQUEST_LOADING:
+      };
+    case actionTypes.CURRENT_ACTION:
+      return {
+        ...state,
+        [keyState]: {
+          ...INITIAL_KEY_STATE,
+          current: payload,
+        },
+      };
+    case actionTypes.RESET_ACTION:
+      return {
+        ...state,
+        [keyState]: {
+          ...INITIAL_STATE[keyState],
+        },
+      };
+    default:
