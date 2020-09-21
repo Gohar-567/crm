@@ -400,3 +400,22 @@ function FormElement({ field, feedback, setFeedback }) {
     );
   }
 }
+
+  const formItemComponent = {
+    select: <SelectComponent />,
+    selectWithTranslation: <SelectWithTranslationComponent />,
+    selectWithFeedback: (
+      <SelectWithFeedbackComponent lanchFeedback={setFeedback} feedbackValue={feedback} />
+    ),
+    color: <ColorComponent />,
+
+    tag: <TagComponent />,
+    array: <ArrayComponent />,
+    country: <CountryComponent />,
+    search: <SearchComponent />,
+  };
+
+  const compunedComponent = {
+    string: (
+      <Input autoComplete="off" maxLength={field.maxLength} defaultValue={field.defaultValue} />
+    ),
