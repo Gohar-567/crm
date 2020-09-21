@@ -168,3 +168,14 @@ IDURAR est un Open Code Source gratuit [fair-code](http://faircode.io) distribu�
 [**IDURAR License 1.0**](https://github.com/idurar/idurar-erp-crm/blob/master/LICENSE)
 
 ## License FAQ :
+6.[Directives de codage](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#coding-guidelines)
+
+7.[Questions](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#questions)
+
+## Service de développement personnalisé
+
+Des services de développement personnalisés sont disponibles : [Contactez-nous](mailto:hello@idurarapp.com)
+
+## Montrez votre soutien
+
+N'oubliez pas de donner une  ⭐️ à ce projet ... Bonne programmation!
