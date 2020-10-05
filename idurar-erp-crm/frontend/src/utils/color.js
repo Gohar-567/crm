@@ -679,3 +679,23 @@ export default color;
     color: 'green',
   },
   {
+  },
+  {
+    value: 'darkcyan',
+    label: 'DarkCyan',
+    color: '#008B8B',
+  },
+  {
+    value: 'teal',
+    label: 'Teal',
+    color: '#008080',
+  },
+  {
+    value: 'turquoise',
+    label: 'Turquoise',
+    color: '#40E0D0',
+  },
+  {
+    value: 'mediumturquoise',
+    label: 'MediumTurquoise',
+    color: '#48D1CC',
