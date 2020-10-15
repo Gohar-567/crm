@@ -419,3 +419,24 @@ function FormElement({ field, feedback, setFeedback }) {
     string: (
       <Input autoComplete="off" maxLength={field.maxLength} defaultValue={field.defaultValue} />
     ),
+          return (
+            <Select.Option key={`${uniqueId()}`} value={option.value}>
+              <Tag bordered={false} color={option.color}>
+                {translate(option.label)}
+              </Tag>
+            </Select.Option>
+          );
+        })}
+      </Select>
+    </Form.Item>
+  );
+  const SelectWithFeedbackComponent = ({ feedbackValue, lanchFeedback }) => (
+    <Form.Item
+      label={translate(field.label)}
+      name={field.name}
+      rules={[
+        {
+          required: field.required || false,
+          type: filedType[field.type] ?? 'any',
+        },
+      ]}
