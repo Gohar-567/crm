@@ -720,3 +720,20 @@ export default color;
   darkturquoise: '#00ced1',
   cadetblue: '#5f9ea0',
   steelblue: '#4682b4',
+  },
+  {
+    value: 'goldenrod',
+    label: 'Goldenrod',
+    color: '#DAA520',
+  },
+  {
+    value: 'darkgoldenrod',
+    label: 'DarkGoldenrod',
+    color: '#B8860B',
+  },
+  {
+    value: 'peru',
+    label: 'Peru',
+    color: '#CD853F',
+  },
+  {
