@@ -151,3 +151,21 @@ export default CrudModule;
       <Row style={show} gutter={(24, 24)}>
         <Col span={10}>
           <p style={{ marginBottom: '10px' }}>{labels}</p>
+import { useCrudContext } from '@/context/crud';
+
+import { CrudLayout } from '@/layout';
+
+function SidePanelTopContent({ config, formElements, withUpload }) {
+  const translate = useLanguage();
+  const { crudContextAction, state } = useCrudContext();
+  const { deleteModalLabels } = config;
+  const { modal, editBox } = crudContextAction;
+
+  const { isReadBoxOpen, isEditBoxOpen } = state;
+  const { result: currentItem } = useSelector(selectCurrentItem);
+  const dispatch = useDispatch();
+
+  const [labels, setLabels] = useState('');
+  useEffect(() => {
+    if (currentItem) {
+      const currentlabels = deleteModalLabels.map((x) => currentItem[x]).join(' ');
