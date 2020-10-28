@@ -181,3 +181,20 @@ export default function EmployeeForm() {
         label={translate('phone')}
         rules={[
           {
+          },
+        ]}
+      >
+        <Input />
+      </Form.Item>
+      <Form.Item
+        name="state"
+        label={translate('State')}
+        rules={[
+          {
+            required: true,
+          },
+        ]}
+      >
+        <Input />
+      </Form.Item>
+    </>
