@@ -224,3 +224,26 @@ module.exports = summary;
                 $sum: 1,
               },
             },
+  const overdueResultMap = overdueResult.map((item) => {
+    return {
+      ...item,
+      status: 'overdue',
+      percentage: Math.round((item.count / totalInvoices.count) * 100),
+    };
+  });
+
+  statuses.forEach((status) => {
+    const found = [...paymentStatusResultMap, ...statusResultMap, ...overdueResultMap].find(
+      (item) => item.status === status
+    );
+    if (found) {
+      result.push(found);
+    }
+  });
+
+  const unpaid = await Model.aggregate([
+    {
+      $match: {
+        removed: false,
+
+        // date: {
