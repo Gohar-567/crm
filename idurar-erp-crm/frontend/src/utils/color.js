@@ -737,3 +737,20 @@ export default color;
     color: '#CD853F',
   },
   {
+    label: 'SkyBlue',
+    color: '#87CEEB',
+  },
+  {
+    value: 'lightskyblue',
+    label: 'LightSkyBlue',
+    color: '#87CEFA',
+  },
+  {
+    value: 'deepskyblue',
+    label: 'DeepSkyBlue',
+    color: '#00BFFF',
+  },
+  {
+    value: 'dodgerblue',
+    label: 'DodgerBlue',
+    color: '#1E90FF',
