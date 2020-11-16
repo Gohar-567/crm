@@ -91,3 +91,19 @@ IDURAR Nemokama atviro kodo erp ir crm programa, pagrįsta "mern-stack": Node.js
 - Priskirti užduotis komandos nariams, nustatyti terminus ir stebėti pažangą.
 - Skirti išteklius ir stebėti projektų išlaidas.
 - Siūlyti bendradarbiavimo funkcijas, tokias kaip dokumentų bendrinimas ir realaus laiko bendravimas.
+## Pardavimų valdymas:
+
+- Leisti vartotojams kurti ir valdyti pardavimų užsakymus, susiejant juos su konkretaus kliento informacija.
+- Įdiegti prekių atsekimo sistemą, patikrinti prekių prieinamumą ir atnaujinti atsargas po kiekvieno pardavimo.
+- Generuoti sąskaitas faktūras ir tvarkyti mokėjimų integraciją su populiariais mokėjimo šliuzais.
+- Teikti informacijos suvestines ir ataskaitas, stebėti pardavimų veiklą ir analizuoti tendencijas.
+
+## Pirkimo valdymas:
+
+- Leisti vartotojams kurti ir valdyti pirkimo užsakymus, nurodydami kiekį ir norimas prekes.
+- Sekti tiekimo informaciją ir valdyti tiekimo santykius.
+- Gavus prekes, atnaujinti atsargų lygius.
+- Tvarkyti pirkimo sąskaitas faktūras ir mokėjimus tiekėjams.
+
+## Atsargų valdymas:
+
