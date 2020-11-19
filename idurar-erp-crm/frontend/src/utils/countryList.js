@@ -1075,3 +1075,21 @@ export const countryList = [
       'America/Porto_Velho',
       'America/Boa_Vista',
       'America/Manaus',
+  },
+  {
+    value: 'MV',
+    label: 'Maldives',
+    timeZone: ['Indian/Maldives'],
+  },
+  {
+    value: 'ML',
+    label: 'Mali',
+    timeZone: ['Africa/Bamako'],
+  },
+  {
+    value: 'MT',
+    label: 'Malta',
+    timeZone: ['Europe/Malta'],
+  },
+  {
+    value: 'MQ',
