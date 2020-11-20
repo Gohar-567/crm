@@ -873,3 +873,20 @@ const listTimeZones = [
   },
   {
     code: 'DK',
+  {
+    code: 'NG',
+    countryName: 'Nigeria',
+    timeZones: ['Africa/Lagos'],
+  },
+  {
+    code: 'NO',
+    countryName: 'Norway',
+    timeZones: ['Europe/Oslo'],
+  },
+  {
+    code: 'OM',
+    countryName: 'Oman',
+    timeZones: ['Asia/Muscat'],
+  },
+  {
+    code: 'PK',
