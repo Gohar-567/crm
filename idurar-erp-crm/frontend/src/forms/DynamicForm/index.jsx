@@ -440,3 +440,25 @@ function FormElement({ field, feedback, setFeedback }) {
           type: filedType[field.type] ?? 'any',
         },
       ]}
+          required: field.required || false,
+          type: filedType[field.type] ?? 'any',
+        },
+      ]}
+    >
+      <Select
+        showSearch={field.showSearch}
+        defaultValue={field.defaultValue}
+        style={{
+          width: '100%',
+        }}
+      >
+        {field.options?.map((option) => {
+          return (
+            <Select.Option key={`${uniqueId()}`} value={option.value}>
+              {option.label}
+            </Select.Option>
+          );
+        })}
+      </Select>
+    </Form.Item>
+  );
