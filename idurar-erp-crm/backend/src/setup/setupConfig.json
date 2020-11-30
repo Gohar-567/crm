@@ -135,3 +135,25 @@
     "valueType": "date"
   },
   {
+  {
+    "setupCategory": "setup_config",
+    "setupKey": "idurar_app_email",
+    "setupValue": "",
+    "valueType": "string"
+  },
+  {
+    "setupCategory": "setup_config",
+    "setupKey": "idurar_app_country",
+    "setupValue": "",
+    "valueType": "string"
+  },
+  {
+    "setupCategory": "setup_config",
+    "setupKey": "idurar_app_timezone",
+    "setupValue": "",
+    "valueType": "string"
+  },
+  {
+    "setupCategory": "setup_config",
+    "setupKey": "idurar_app_licence_email",
+    "setupValue": "",
