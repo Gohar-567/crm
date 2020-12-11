@@ -912,3 +912,22 @@ const listTimeZones = [
   {
     code: 'CL',
     countryName: 'Chile',
+    code: 'TH',
+    countryName: 'Thailand',
+    timeZones: ['Asia/Bangkok'],
+  },
+  {
+    code: 'TT',
+    countryName: 'Trinidad and Tobago',
+    timeZones: ['America/Port_of_Spain'],
+  },
+  {
+    code: 'TN',
+    countryName: 'Tunisia',
+    timeZones: ['Africa/Tunis'],
+  },
+  {
+    code: 'TR',
+    countryName: 'Turkey',
+    timeZones: ['Europe/Istanbul'],
+  },
