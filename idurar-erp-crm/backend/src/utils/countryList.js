@@ -931,3 +931,24 @@ const listTimeZones = [
     countryName: 'Turkey',
     timeZones: ['Europe/Istanbul'],
   },
+    countryName: 'Bangladesh',
+    timeZones: ['Asia/Dhaka'],
+  },
+  {
+    code: 'BY',
+    countryName: 'Belarus',
+    timeZones: ['Europe/Minsk'],
+  },
+  {
+    code: 'BE',
+    countryName: 'Belgium',
+    timeZones: ['Europe/Brussels'],
+  },
+  {
+    code: 'BZ',
+    countryName: 'Belize',
+    timeZones: ['America/Belize'],
+  },
+  {
+    code: 'BT',
+    countryName: 'Bhutan',
