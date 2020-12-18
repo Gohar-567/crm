@@ -133,3 +133,13 @@ export default function ItemRow({ field, remove, current = null }) {
   const updateQt = (value) => {
     setQuantity(value);
   };
+          </Form.Item>
+        </Form.Item>
+      </Col>
+
+      <div style={{ position: 'absolute', right: '-20px', top: ' 5px' }}>
+        <DeleteOutlined onClick={() => remove(field.name)} />
+      </div>
+    </Row>
+  );
+}
