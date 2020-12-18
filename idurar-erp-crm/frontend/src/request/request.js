@@ -316,3 +316,23 @@ export default request;
 
   search: async ({ entity, options = {} }) => {
     try {
+      successHandler(response, {
+        notifyOnSuccess: true,
+        notifyOnFailed: true,
+      });
+      return response.data;
+    } catch (error) {
+      return errorHandler(error);
+    }
+  },
+
+  upload: async ({ entity, id, jsonData }) => {
+    try {
+      includeToken();
+      const response = await axios.patch(entity + '/upload/' + id, jsonData, {
+        headers: {
+          'Content-Type': 'multipart/form-data',
+        },
+      });
+      successHandler(response, {
+        notifyOnSuccess: true,
