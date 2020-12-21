@@ -319,3 +319,28 @@ function LoadInvoiceForm({ subTotal = 0, current = null }) {
         <Col className="gutter-row" span={5}>
           <Form.Item
             label={translate('status')}
+              <Button type="primary" htmlType="submit" icon={<PlusOutlined />} block>
+                {translate('Save')}
+              </Button>
+            </Form.Item>
+          </Col>
+          <Col className="gutter-row" span={4} offset={10}>
+            <p
+              style={{
+                paddingLeft: '12px',
+                paddingTop: '5px',
+                margin: 0,
+                textAlign: 'right',
+              }}
+            >
+              {translate('Sub Total')} :
+            </p>
+          </Col>
+          <Col className="gutter-row" span={5}>
+            <MoneyInputFormItem readOnly value={subTotal} />
+          </Col>
+        </Row>
+        <Row gutter={[12, -5]}>
+          <Col className="gutter-row" span={4} offset={15}>
+            <Form.Item
+              name="taxRate"
