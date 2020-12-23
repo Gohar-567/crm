@@ -952,3 +952,20 @@ const listTimeZones = [
   {
     code: 'BT',
     countryName: 'Bhutan',
+  {
+    code: 'AT',
+    countryName: 'Austria',
+    timeZones: ['Europe/Vienna'],
+  },
+  {
+    code: 'AZ',
+    countryName: 'Azerbaijan',
+    timeZones: ['Asia/Baku'],
+  },
+  {
+    code: 'BH',
+    countryName: 'Bahrain',
+    timeZones: ['Asia/Bahrain'],
+  },
+  {
+    code: 'BD',
