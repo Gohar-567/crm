@@ -109,3 +109,26 @@ export default UpdateAdmin;
       ></PageHeader>
       <Row align="start">
         <Col xs={{ span: 24 }} sm={{ span: 6 }} md={{ span: 4 }}></Col>
+
+  const onSubmit = (fieldsValue) => {
+    if (fieldsValue.file) {
+      fieldsValue.file = fieldsValue.file[0].originFileObj;
+    }
+
+    dispatch(updateProfile({ entity: 'admin/profile', jsonData: fieldsValue }));
+  };
+
+  return (
+    <div>
+      <PageHeader
+        onBack={() => updatePanel.close()}
+        title={ENTITY_NAME}
+        ghost={false}
+        extra={[
+          <Button
+            onClick={() => updatePanel.close()}
+            key={`${uniqueId()}`}
+            icon={<CloseCircleOutlined />}
+          >
+            {translate('Close')}
+          </Button>,
