@@ -98,3 +98,10 @@ module.exports = forgetPassword;
   });
 
   return res.status(200).json({
+    success: true,
+    result: null,
+    message: 'Check your email inbox , to reset your password',
+  });
+};
+
+module.exports = forgetPassword;
