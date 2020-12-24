@@ -121,3 +121,18 @@ export default function SidePanel({ config, topContent, bottomContent, fixHeader
       setSidePanel(isPanelClose);
       setLeftSider(0);
       timer = setTimeout(() => {
+        setOpacitySider(1);
+        setPaddingTopSider(0);
+      }, 200);
+    }
+
+    return () => clearTimeout(timer);
+  }, [isPanelClose]);
+
+  const collapsePanel = () => {
+    panel.collapse();
+  };
+
+  const collapsePanelBox = () => {
+    collapsedBox.collapse();
+  };
