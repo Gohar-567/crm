@@ -171,3 +171,18 @@ export default function HeaderContent() {
       label: <Link to={'/settings'}>{translate('app_settings')}</Link>,
     },
 
+        </div>
+      </div>
+    );
+  };
+
+  const DropdownMenu = ({ text }) => {
+    return <span style={{}}>{text}</span>;
+  };
+
+  const items = [
+    {
+      label: <ProfileDropdown className="headerDropDownMenu" />,
+      key: 'ProfileDropdown',
+    },
+    {
