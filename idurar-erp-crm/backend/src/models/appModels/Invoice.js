@@ -196,3 +196,27 @@ module.exports = mongoose.model('Invoice', invoiceSchema);
       path: String,
       description: String,
       isPublic: {
+    required: true,
+  },
+  content: String,
+  recurring: {
+    type: String,
+    enum: ['daily', 'weekly', 'monthly', 'annually', 'quarter'],
+  },
+  date: {
+    type: Date,
+    required: true,
+  },
+  expiredDate: {
+    type: Date,
+    required: true,
+  },
+  client: {
+    type: mongoose.Schema.ObjectId,
+    ref: 'Client',
+    required: true,
+    autopopulate: true,
+  },
+  converted: {
+    from: {
+      type: String,
