@@ -148,3 +148,23 @@ export default function SearchItem({ config }) {
 
   useEffect(() => {
     if (debouncedValue != '') {
+      onSearch={onSearch}
+      style={{ width: '100%' }}
+      onSelect={onSelect}
+    >
+      {selectOptions.map((optionField) => (
+        <Select.Option key={optionField[outputValue]} value={optionField[outputValue]}>
+          {labels(optionField)}
+        </Select.Option>
+      ))}
+    </Select>
+  );
+}
+
+export default function SearchItem({ config }) {
+  const [state, setState] = useState([0]);
+
+  const onRerender = () => {
+    setState([state + 1]);
+  };
+
