@@ -220,3 +220,25 @@ module.exports = mongoose.model('Invoice', invoiceSchema);
   converted: {
     from: {
       type: String,
+    type: Number,
+    default: 0,
+  },
+  subTotal: {
+    type: Number,
+    default: 0,
+  },
+  taxTotal: {
+    type: Number,
+    default: 0,
+  },
+  total: {
+    type: Number,
+    default: 0,
+  },
+  currency: {
+    type: String,
+    default: 'NA',
+    uppercase: true,
+    required: true,
+  },
+  credit: {
