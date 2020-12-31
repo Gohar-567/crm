@@ -125,3 +125,26 @@ export default MultiStepSelectAsync;
               });
             }
           }}
+          });
+
+          setSecondSelectOptions(data?.result?.[0]?.[subEntityName]);
+          return;
+        }
+        const data = await asyncList(entityName);
+        setFirstSelectOptions(data.result);
+      } catch (error) {
+        errorHandler(error);
+      } finally {
+        setLoading(false);
+      }
+    }
+    fetchData();
+  }, [firstSelectedOption]);
+
+  return (
+    <Space direction="vertical" style={style}>
+      <Select
+        placeholder="Select an option"
+        style={{ width: 200 }}
+        {...firstSelectProps}
+        loading={!firstSelectedOption ? loading : false}
