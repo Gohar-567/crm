@@ -62,3 +62,27 @@ app.use(errorHandlers.productionErrors);
 
 // done! we export it so we can start the site in start.js
 module.exports = app;
+const fileUpload = require('express-fileupload');
+// create our Express app
+const app = express();
+
+app.use(
+  cors({
+    origin: true,
+    credentials: true,
+  })
+);
+
+app.use(cookieParser());
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+app.use(compression());
+
+// // default options
+// app.use(fileUpload());
+
+// Here our API Routes
+
+app.use('/api', coreAuthRouter);
+app.use('/api', adminAuth.isValidAuthToken, coreApiRouter);
