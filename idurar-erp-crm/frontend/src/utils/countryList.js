@@ -1093,3 +1093,26 @@ export const countryList = [
   },
   {
     value: 'MQ',
+  },
+  {
+    label: 'Andorra',
+    value: 'AD',
+  },
+  {
+    label: 'Angola',
+    value: 'AO',
+  },
+  {
+    label: 'Anguilla',
+    value: 'AI',
+  },
+  {
+    label: 'Argentina',
+    value: 'AR',
+    timeZone: [
+      'America/Argentina/Buenos_Aires',
+      'America/Argentina/Cordoba',
+      'America/Argentina/Salta',
+      'America/Argentina/Jujuy',
+      'America/Argentina/Tucuman',
+      'America/Argentina/Catamarca',
