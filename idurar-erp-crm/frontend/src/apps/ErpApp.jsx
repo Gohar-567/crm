@@ -109,3 +109,28 @@ export default function ErpCrmApp() {
               style={{
                 margin: '40px auto 30px',
                 overflow: 'initial',
+import { selectSettings } from '@/redux/settings/selectors';
+
+import AppRouter from '@/router/AppRouter';
+
+import useResponsive from '@/hooks/useResponsive';
+
+import storePersist from '@/redux/storePersist';
+
+export default function ErpCrmApp() {
+  const { Content } = Layout;
+
+  // const { state: stateApp, appContextAction } = useAppContext();
+  // // const { app } = appContextAction;
+  // const { isNavMenuClose, currentApp } = stateApp;
+
+  const { isMobile } = useResponsive();
+
+  const dispatch = useDispatch();
+
+  useLayoutEffect(() => {
+    dispatch(settingsAction.list({ entity: 'setting' }));
+  }, []);
+
+  // const appSettings = useSelector(selectAppSettings);
+
