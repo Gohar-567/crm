@@ -75,3 +75,24 @@ module.exports = updatePassword;
     salt: salt,
   };
 
+const mongoose = require('mongoose');
+const bcrypt = require('bcryptjs');
+const { generate: uniqueId } = require('shortid');
+
+const updatePassword = async (userModel, req, res) => {
+  const UserPassword = mongoose.model(userModel + 'Password');
+
+  const reqUserName = userModel.toLowerCase();
+  const userProfile = req[reqUserName];
+
+  let { password } = req.body;
+
+  if (password.length < 8)
+    return res.status(400).json({
+      msg: 'The password needs to be at least 8 characters long.',
+    });
+
+  // Find document by id and updates with the required fields
+
+  if (userProfile.email === 'admin@admin.com') {
+    return res.status(403).json({
