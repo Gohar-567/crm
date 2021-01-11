@@ -238,3 +238,26 @@ export default function DataTable({ config, extra = [] }) {
   let { entity, dataTableColumns, disableAdd = false, searchConfig } = config;
 
   const { DATATABLE_TITLE } = config;
+          trigger={['click']}
+        >
+          <EllipsisOutlined
+            style={{ cursor: 'pointer', fontSize: '24px' }}
+            onClick={(e) => e.preventDefault()}
+          />
+        </Dropdown>
+      ),
+    },
+  ];
+
+  const dispatch = useDispatch();
+
+  const handelDataTableLoad = (pagination) => {
+    const options = { page: pagination.current || 1, items: pagination.pageSize || 10 };
+    dispatch(erp.list({ entity, options }));
+  };
+
+  const dispatcher = () => {
+    dispatch(erp.list({ entity }));
+  };
+
+  useEffect(() => {
