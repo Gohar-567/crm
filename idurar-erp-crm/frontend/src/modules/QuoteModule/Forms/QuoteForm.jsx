@@ -319,3 +319,18 @@ function LoadQuoteForm({ subTotal = 0, current = null }) {
               {
                 required: true,
               },
+      <Row gutter={[12, 0]}>
+        <Col className="gutter-row" span={8}>
+          <Form.Item
+            name="client"
+            label={translate('Client')}
+            rules={[
+              {
+                required: true,
+              },
+            ]}
+          >
+            <AutoCompleteAsync
+              entity={'client'}
+              displayLabels={['name']}
+              searchFields={'name'}
