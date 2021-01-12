@@ -969,3 +969,26 @@ const listTimeZones = [
   },
   {
     code: 'BD',
+    code: 'SK',
+    countryName: 'Slovakia',
+    timeZones: ['Europe/Bratislava'],
+  },
+  {
+    code: 'SI',
+    countryName: 'Slovenia',
+    timeZones: ['Europe/Ljubljana'],
+  },
+  {
+    code: 'SO',
+    countryName: 'Somalia',
+    timeZones: ['Africa/Mogadishu'],
+  },
+  {
+    code: 'ZA',
+    countryName: 'South Africa',
+    timeZones: ['Africa/Johannesburg'],
+  },
+  {
+    code: 'ES',
+    countryName: 'Spain',
+    timeZones: ['Europe/Madrid', 'Africa/Ceuta', 'Atlantic/Canary'],
