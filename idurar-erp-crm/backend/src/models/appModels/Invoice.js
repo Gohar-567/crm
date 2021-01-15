@@ -242,3 +242,19 @@ module.exports = mongoose.model('Invoice', invoiceSchema);
     required: true,
   },
   credit: {
+      enum: ['quote', 'offer'],
+    },
+    offer: {
+      type: mongoose.Schema.ObjectId,
+      ref: 'Offer',
+    },
+    quote: {
+      type: mongoose.Schema.ObjectId,
+      ref: 'Quote',
+    },
+  },
+  items: [
+    {
+      // product: {
+      //   type: mongoose.Schema.ObjectId,
+      //   ref: 'Product',
