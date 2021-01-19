@@ -169,3 +169,20 @@ function SidePanelTopContent({ config, formElements, withUpload }) {
   useEffect(() => {
     if (currentItem) {
       const currentlabels = deleteModalLabels.map((x) => currentItem[x]).join(' ');
+        </Col>
+        <Col span={14}>
+          <Button
+            onClick={removeItem}
+            type="text"
+            icon={<DeleteOutlined />}
+            size="small"
+            style={{ float: 'right', marginLeft: '5px', marginTop: '10px' }}
+          >
+            {translate('remove')}
+          </Button>
+          <Button
+            onClick={editItem}
+            type="text"
+            icon={<EditOutlined />}
+            size="small"
+            style={{ float: 'right', marginLeft: '0px', marginTop: '10px' }}
