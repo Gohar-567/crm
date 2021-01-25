@@ -992,3 +992,20 @@ const listTimeZones = [
     code: 'ES',
     countryName: 'Spain',
     timeZones: ['Europe/Madrid', 'Africa/Ceuta', 'Atlantic/Canary'],
+    timeZones: ['Asia/Jakarta', 'Asia/Pontianak', 'Asia/Makassar', 'Asia/Jayapura'],
+  },
+  {
+    code: 'IR',
+    countryName: 'Iran',
+    timeZones: ['Asia/Tehran'],
+  },
+  {
+    code: 'IQ',
+    countryName: 'Iraq',
+    timeZones: ['Asia/Baghdad'],
+  },
+  {
+    code: 'IE',
+    countryName: 'Ireland',
+    timeZones: ['Europe/Dublin'],
+  },
