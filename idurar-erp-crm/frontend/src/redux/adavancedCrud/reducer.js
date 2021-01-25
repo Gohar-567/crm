@@ -151,3 +151,10 @@ export default erpReducer;
   },
   createInvoice: {
     result: null,
+      };
+    default:
+      return state;
+  }
+};
+
+export default erpReducer;
