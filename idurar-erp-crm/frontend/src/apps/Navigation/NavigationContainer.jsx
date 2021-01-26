@@ -227,3 +227,18 @@ function MobileSidebar() {
       theme={'light'}
     >
       <div
+        className="logo"
+        onClick={() => navigate('/')}
+        style={{
+          cursor: 'pointer',
+        }}
+      >
+        <img src={logoIcon} alt="Logo" style={{ marginLeft: '-5px', height: '40px' }} />
+
+        {!showLogoApp && (
+          <img
+            src={logoText}
+            alt="Logo"
+            style={{
+              marginTop: '3px',
+              marginLeft: '10px',
