@@ -1116,3 +1116,18 @@ export const countryList = [
       'America/Argentina/Jujuy',
       'America/Argentina/Tucuman',
       'America/Argentina/Catamarca',
+  {
+    value: 'MK',
+    label: 'Macedonia',
+    timeZone: ['Europe/Skopje'],
+  },
+  {
+    value: 'RO',
+    label: 'Romania',
+    timeZone: ['Europe/Bucharest'],
+  },
+  {
+    value: 'RU',
+    label: 'Russia',
+    timeZone: [
+      'Europe/Kaliningrad',
