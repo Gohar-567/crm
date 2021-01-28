@@ -150,3 +150,28 @@ export default function RegisterForm({ userLocation }) {
           ))}
         </Select>
       </Form.Item>
+      >
+        <Input prefix={<UserOutlined className="site-form-item-icon" />} size="large" />
+      </Form.Item>
+      <Form.Item
+        name="email"
+        label={translate('email')}
+        rules={[
+          {
+            required: true,
+          },
+          {
+            type: 'email',
+          },
+        ]}
+      >
+        <Input
+          prefix={<MailOutlined className="site-form-item-icon" />}
+          type="email"
+          size="large"
+        />
+      </Form.Item>
+      <Form.Item
+        name="password"
+        label={translate('password')}
+        rules={[
