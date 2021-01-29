@@ -1131,3 +1131,21 @@ export const countryList = [
     label: 'Russia',
     timeZone: [
       'Europe/Kaliningrad',
+  },
+  {
+    label: 'Belgium',
+    value: 'BE',
+    timeZone: ['Europe/Brussels'],
+  },
+  {
+    label: 'Belize',
+    value: 'BZ',
+    timeZone: ['America/Belize'],
+  },
+  {
+    label: 'Benin',
+    value: 'BJ',
+  },
+  {
+    label: 'Bermuda',
+    value: 'BM',
