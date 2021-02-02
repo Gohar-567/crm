@@ -334,3 +334,24 @@ function LoadQuoteForm({ subTotal = 0, current = null }) {
               entity={'client'}
               displayLabels={['name']}
               searchFields={'name'}
+              }}
+            >
+              {translate('Sub Total')} :
+            </p>
+          </Col>
+          <Col className="gutter-row" span={5}>
+            <MoneyInputFormItem readOnly value={subTotal} />
+          </Col>
+        </Row>
+        <Row gutter={[12, -5]}>
+          <Col className="gutter-row" span={4} offset={15}>
+            <Form.Item
+              name="taxRate"
+              rules={[
+                {
+                  required: true,
+                },
+              ]}
+            >
+              <SelectAsync
+                value={taxRate}
