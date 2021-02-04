@@ -142,3 +142,22 @@ const INITIAL_STATE = {
         showSizeChanger: false,
         total: 1,
       },
+          isLoading: false,
+          isSuccess: false,
+        },
+      };
+    case actionTypes.REQUEST_SUCCESS:
+      return {
+        ...state,
+        [keyState]: {
+          result: payload,
+          isLoading: false,
+          isSuccess: true,
+        },
+      };
+    case actionTypes.CURRENT_ACTION:
+      return {
+        ...state,
+        [keyState]: {
+          ...state[keyState],
+          current: payload,
