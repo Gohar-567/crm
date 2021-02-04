@@ -143,3 +143,26 @@ export default function AdminForm({ isUpdateForm = false, isForAdminOwner = fals
 
       {/* <Form.Item
         name="file"
+      <Form.Item
+        label={translate('Role')}
+        name="role"
+        rules={[
+          {
+            required: true,
+          },
+        ]}
+      >
+        <Select>
+          <Select.Option value="owner" disabled={!isForAdminOwner}>
+            {translate('Account owner')}
+          </Select.Option>
+          <Select.Option value="admin" disabled={isForAdminOwner}>
+            {translate('super_admin')}
+          </Select.Option>
+          <Select.Option value="manager" disabled={isForAdminOwner}>
+            {translate('manager')}
+          </Select.Option>
+          <Select.Option value="employee" disabled={isForAdminOwner}>
+            {translate('employee')}
+          </Select.Option>
+          <Select.Option value="create_only" disabled={isForAdminOwner}>
