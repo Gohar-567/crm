@@ -78,3 +78,15 @@ export function contextReducer(state, action) {
         dataTableList: {
           isOpen: false,
         },
+        [keyState]: { isOpen: true },
+      };
+    case actionTypes.CLOSE_PANEL:
+      return {
+        ...initialState,
+      };
+
+    default: {
+      throw new Error(`Unhandled action type: ${action.type}`);
+    }
+  }
+}
