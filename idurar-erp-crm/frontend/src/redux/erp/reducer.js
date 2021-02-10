@@ -161,3 +161,20 @@ const INITIAL_STATE = {
         [keyState]: {
           ...state[keyState],
           current: payload,
+    },
+    isLoading: false,
+    isSuccess: false,
+  },
+  create: {
+    result: null,
+    current: null,
+    isLoading: false,
+    isSuccess: false,
+  },
+  update: {
+    result: null,
+    current: null,
+    isLoading: false,
+    isSuccess: false,
+  },
+  delete: {
