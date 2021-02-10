@@ -754,3 +754,19 @@ export default color;
     value: 'dodgerblue',
     label: 'DodgerBlue',
     color: '#1E90FF',
+  },
+  {
+    value: 'crimson',
+    label: 'Crimson',
+    color: '#DC143C',
+  },
+  {
+    value: 'firebrick',
+    label: 'FireBrick',
+    color: '#B22222',
+  },
+  {
+    value: 'darkred',
+    label: 'DarkRed',
+    color: '#8B0000',
+  },
