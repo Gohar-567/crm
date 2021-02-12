@@ -88,3 +88,18 @@ module.exports = summary;
     },
   ]);
 
+  const currentDate = moment();
+  let startDate = currentDate.clone().startOf(defaultType);
+  let endDate = currentDate.clone().endOf(defaultType);
+
+  // get total amount of invoices
+  const result = await Model.aggregate([
+    {
+      $match: {
+        removed: false,
+
+        // date: {
+        //   $gte: startDate.toDate(),
+        //   $lte: endDate.toDate(),
+        // },
+      },
