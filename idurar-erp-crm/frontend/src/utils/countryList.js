@@ -1149,3 +1149,23 @@ export const countryList = [
   {
     label: 'Bermuda',
     value: 'BM',
+    value: 'GH',
+  },
+  {
+    label: 'Gibraltar',
+    value: 'GI',
+  },
+  {
+    label: 'Greece',
+    value: 'GR',
+    timeZone: ['Europe/Athens'],
+  },
+  {
+    label: 'Greenland',
+    value: 'GL',
+    timeZone: ['America/Godthab', 'America/Danmarkshavn', 'America/Scoresbysund', 'America/Thule'],
+  },
+  {
+    label: 'Guadeloupe',
+    value: 'GP',
+  },
