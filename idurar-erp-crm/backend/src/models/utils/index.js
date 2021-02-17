@@ -50,3 +50,27 @@ module.exports = { constrollersList, appModelsList, modelsFiles, entityList, rou
 }
 
 module.exports = { constrollersList, appModelsList, modelsFiles, entityList, routesList };
+const { basename, extname } = require('path');
+const { globSync } = require('glob');
+
+const appModelsFiles = globSync('./src/models/appModels/**/*.js');
+
+const pattern = './src/models/**/*.js';
+
+const modelsFiles = globSync(pattern).map((filePath) => {
+  const fileNameWithExtension = basename(filePath);
+  const fileNameWithoutExtension = fileNameWithExtension.replace(
+    extname(fileNameWithExtension),
+    ''
+  );
+  return fileNameWithoutExtension;
+});
+
+const constrollersList = [];
+const appModelsList = [];
+const entityList = [];
+const routesList = [];
+
+for (const filePath of appModelsFiles) {
+  const fileNameWithExtension = basename(filePath);
+  const fileNameWithoutExtension = fileNameWithExtension.replace(
