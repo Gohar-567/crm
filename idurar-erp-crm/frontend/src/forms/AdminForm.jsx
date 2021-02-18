@@ -166,3 +166,19 @@ export default function AdminForm({ isUpdateForm = false, isForAdminOwner = fals
             {translate('employee')}
           </Select.Option>
           <Select.Option value="create_only" disabled={isForAdminOwner}>
+          },
+        ]}
+      >
+        <Input autoComplete="off" />
+      </Form.Item>
+      <Form.Item
+        label={translate('email')}
+        name="email"
+        rules={[
+          {
+            required: true,
+          },
+          {
+            type: 'email',
+          },
+        ]}
