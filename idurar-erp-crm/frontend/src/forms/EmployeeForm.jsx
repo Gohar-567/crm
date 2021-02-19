@@ -198,3 +198,25 @@ export default function EmployeeForm() {
         <Input />
       </Form.Item>
     </>
+            required: true,
+          },
+          {
+            pattern: validatePhoneNumber, // importing regex from helper.js utility file to validate
+          },
+        ]}
+      >
+        <Input />
+      </Form.Item>
+      <Form.Item
+        name="department"
+        label={translate('Department')}
+        rules={[
+          {
+            required: true,
+          },
+        ]}
+      >
+        <Input />
+      </Form.Item>
+      <Form.Item
+        name="position"
