@@ -161,3 +161,25 @@ export default function AutoCompleteAsync({
 
   const asyncSearch = async (options) => {
     return await request.search({ entity, options });
+import { useState, useEffect, useRef } from 'react';
+
+import { request } from '@/request';
+import useOnFetch from '@/hooks/useOnFetch';
+import useDebounce from '@/hooks/useDebounce';
+import { useNavigate } from 'react-router-dom';
+
+import { Select, Empty } from 'antd';
+import useLanguage from '@/locale/useLanguage';
+
+export default function AutoCompleteAsync({
+  entity,
+  displayLabels,
+  searchFields,
+  outputValue = '_id',
+  redirectLabel = 'Add New',
+  withRedirect = false,
+  urlToRedirect = '/',
+  value, /// this is for update
+  onChange, /// this is for update
+}) {
+  const translate = useLanguage();
