@@ -77,3 +77,23 @@ module.exports = downloadPdf = async (req, res, { directory, id }) => {
     }
   }
 };
+        result,
+        async () => {
+          return res.download(targetLocation, (error) => {
+            if (error)
+              return res.status(500).json({
+                success: false,
+                result: null,
+                message: "Couldn't find file",
+                error: error.message,
+              });
+          });
+        }
+      );
+    } else {
+      return res.status(404).json({
+        success: false,
+        result: null,
+        message: `Model '${modelName}' does not exist`,
+      });
+    }
