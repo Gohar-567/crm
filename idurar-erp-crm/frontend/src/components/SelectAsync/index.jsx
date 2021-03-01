@@ -115,3 +115,12 @@ const SelectAsync = ({
   urlToRedirect = '/',
   placeholder = 'select',
   value,
+      })}
+      {withRedirect && (
+        <Select.Option value={'redirectURL'}>{`+ ` + translate(redirectLabel)}</Select.Option>
+      )}
+    </Select>
+  );
+};
+
+export default SelectAsync;
