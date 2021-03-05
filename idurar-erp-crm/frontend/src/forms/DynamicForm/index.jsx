@@ -462,3 +462,21 @@ function FormElement({ field, feedback, setFeedback }) {
       </Select>
     </Form.Item>
   );
+    // enum: 'enum',
+    // date: 'date',
+    url: 'url',
+    website: 'url',
+    email: 'email',
+  };
+
+  const customFormItem = formItemComponent[field.type];
+  let renderComponent = compunedComponent[field.type];
+
+  if (!renderComponent) {
+    renderComponent = compunedComponent['string'];
+  }
+
+  if (customFormItem) return <>{customFormItem}</>;
+  else {
+    return (
+      <Form.Item
