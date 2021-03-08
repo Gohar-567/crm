@@ -234,3 +234,19 @@ export default function DataTable({ config, extra = [] }) {
     },
     ...extra,
     {
+      controller.abort();
+    };
+  }, []);
+
+  return (
+    <>
+      <PageHeader
+        onBack={() => window.history.back()}
+        backIcon={<ArrowLeftOutlined />}
+        title={DATATABLE_TITLE}
+        ghost={false}
+        extra={[
+          <Input
+            key={`searchFilterDataTable}`}
+            onChange={filterTable}
+            placeholder={translate('search')}
