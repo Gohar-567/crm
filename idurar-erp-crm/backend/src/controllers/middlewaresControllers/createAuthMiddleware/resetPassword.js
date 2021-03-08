@@ -130,3 +130,27 @@ module.exports = resetPassword;
   const emailToken = shortid.generate();
 
   const token = jwt.sign(
+      success: false,
+      result: null,
+      message: 'Your account is disabled, contact your account adminstrator',
+    });
+
+  if (!databasePassword || !user)
+    return res.status(404).json({
+      success: false,
+      result: null,
+      message: 'No account with this email has been registered.',
+    });
+
+  const isMatch = resetToken === databasePassword.resetToken;
+  if (!isMatch || databasePassword.resetToken === undefined || databasePassword.resetToken === null)
+    return res.status(403).json({
+      success: false,
+      result: null,
+      message: 'Invalid reset token',
+    });
+
+  // validate
+  const objectSchema = Joi.object({
+    password: Joi.string().required(),
+    userId: Joi.string().required(),
