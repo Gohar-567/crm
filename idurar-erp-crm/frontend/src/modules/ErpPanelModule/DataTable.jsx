@@ -261,3 +261,23 @@ export default function DataTable({ config, extra = [] }) {
   };
 
   useEffect(() => {
+import { useEffect } from 'react';
+import {
+  EyeOutlined,
+  EditOutlined,
+  DeleteOutlined,
+  FilePdfOutlined,
+  RedoOutlined,
+  PlusOutlined,
+  EllipsisOutlined,
+  ArrowRightOutlined,
+  ArrowLeftOutlined,
+} from '@ant-design/icons';
+import { Dropdown, Table, Button } from 'antd';
+import { PageHeader } from '@ant-design/pro-layout';
+
+import AutoCompleteAsync from '@/components/AutoCompleteAsync';
+import { useSelector, useDispatch } from 'react-redux';
+import useLanguage from '@/locale/useLanguage';
+import { erp } from '@/redux/erp/actions';
+import { selectListItems } from '@/redux/erp/selectors';
