@@ -1192,3 +1192,20 @@ export const countryList = [
       'Asia/Srednekolymsk',
       'Asia/Kamchatka',
       'Asia/Anadyr',
+    label: 'Hungary',
+    value: 'HU',
+    timeZone: ['Europe/Budapest'],
+  },
+  {
+    label: 'Iceland',
+    value: 'IS',
+    timeZone: ['Atlantic/Reykjavik'],
+  },
+  {
+    value: 'IN',
+    label: 'India',
+    timeZone: ['Asia/Kolkata'],
+  },
+  {
+    value: 'ID',
+    label: 'Indonesia',
