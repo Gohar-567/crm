@@ -157,3 +157,18 @@ export default function Payment({ config, currentItem }) {
             }}
           ></PageHeader>
           <Divider dashed />
+import { useState, useEffect } from 'react';
+
+import { Button, Row, Col, Descriptions, Tag, Divider } from 'antd';
+import { PageHeader } from '@ant-design/pro-layout';
+import { FileTextOutlined, CloseCircleOutlined } from '@ant-design/icons';
+import { generate as uniqueId } from 'shortid';
+import { useMoney, useDate } from '@/settings';
+import { useNavigate } from 'react-router-dom';
+import useLanguage from '@/locale/useLanguage';
+import UpdatePayment from './UpdatePayment';
+import { tagColor } from '@/utils/statusTagColor';
+
+export default function Payment({ config, currentItem }) {
+  const translate = useLanguage();
+  const { entity, ENTITY_NAME } = config;
