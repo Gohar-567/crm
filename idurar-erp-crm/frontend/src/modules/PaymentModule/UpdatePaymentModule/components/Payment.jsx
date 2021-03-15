@@ -172,3 +172,20 @@ import { tagColor } from '@/utils/statusTagColor';
 export default function Payment({ config, currentItem }) {
   const translate = useLanguage();
   const { entity, ENTITY_NAME } = config;
+
+  const money = useMoney();
+  const navigate = useNavigate();
+
+  const [currentErp, setCurrentErp] = useState(currentItem);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    if (currentItem) {
+      const { invoice, _id, ...others } = currentItem;
+      setCurrentErp({ ...others, ...invoice, _id });
+    }
+    return () => controller.abort();
+  }, [currentItem]);
+
+  const [client, setClient] = useState({});
+
