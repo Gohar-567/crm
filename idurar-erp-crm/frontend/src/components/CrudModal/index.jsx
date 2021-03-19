@@ -62,3 +62,10 @@ export default function DeleteModal({ config, children }) {
   const { isModalOpen } = state;
   const { modal } = crudContextAction;
 
+      onCancel={handleCancel}
+      confirmLoading={isLoading}
+    >
+      {children}
+    </Modal>
+  );
+}
