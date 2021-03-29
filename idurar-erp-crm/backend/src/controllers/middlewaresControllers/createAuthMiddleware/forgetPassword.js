@@ -105,3 +105,20 @@ module.exports = forgetPassword;
 };
 
 module.exports = forgetPassword;
+  const user = await User.findOne({ email: email, removed: false });
+  const databasePassword = await UserPassword.findOne({ user: user._id, removed: false });
+
+  // console.log(user);
+  if (!user)
+    return res.status(404).json({
+      success: false,
+      result: null,
+      message: 'No account with this email has been registered.',
+    });
+
+  const resetToken = shortid.generate();
+  await UserPassword.findOneAndUpdate(
+    { user: user._id },
+    { resetToken },
+    {
+      new: true,
