@@ -134,3 +134,11 @@ export default function ErpCrmApp() {
 
   // const appSettings = useSelector(selectAppSettings);
 
+              <AppRouter />
+            </Content>
+          </Layout>
+        )}
+      </Layout>
+    );
+  else return <PageLoader />;
+}
