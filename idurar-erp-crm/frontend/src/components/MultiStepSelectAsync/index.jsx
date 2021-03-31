@@ -148,3 +148,23 @@ export default MultiStepSelectAsync;
         style={{ width: 200 }}
         {...firstSelectProps}
         loading={!firstSelectedOption ? loading : false}
+  secondSelectLabelKey = 'label',
+  entityName,
+  subEntityName = 'items',
+  value = {},
+  onChange,
+  style,
+}) => {
+  const firstSelectedOption = value.firstSelectedOption;
+  const [firstSelectOptions, setFirstSelectOptions] = useState([]);
+  const [secondSelectOptions, setSecondSelectOptions] = useState([]);
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    async function fetchData() {
+      setLoading(true);
+      try {
+        if (firstSelectedOption) {
+          const data = await asyncFilter(entityName, {
+            filter: '_id',
+            equal: firstSelectedOption[firstSelectIdKey],
