@@ -355,3 +355,23 @@ function LoadQuoteForm({ subTotal = 0, current = null }) {
             >
               <SelectAsync
                 value={taxRate}
+            name="status"
+            rules={[
+              {
+                required: false,
+              },
+            ]}
+            initialValue={'draft'}
+          >
+            <Select
+              options={[
+                { value: 'draft', label: translate('Draft') },
+                { value: 'pending', label: translate('Pending') },
+                { value: 'sent', label: translate('Sent') },
+                { value: 'accepted', label: translate('Accepted') },
+                { value: 'declined', label: translate('Declined') },
+              ]}
+            ></Select>
+          </Form.Item>
+        </Col>
+
