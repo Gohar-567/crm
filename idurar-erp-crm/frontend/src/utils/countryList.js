@@ -1209,3 +1209,24 @@ export const countryList = [
   {
     value: 'ID',
     label: 'Indonesia',
+    label: 'Papua New Guinea',
+  },
+  {
+    value: 'PY',
+    label: 'Paraguay',
+    timeZone: ['America/Asuncion'],
+  },
+  {
+    value: 'PE',
+    label: 'Peru',
+    timeZone: ['America/Lima'],
+  },
+  {
+    value: 'PH',
+    label: 'Philippines',
+    timeZone: ['Asia/Manila'],
+  },
+  {
+    value: 'PL',
+    label: 'Poland',
+    timeZone: ['Europe/Warsaw'],
