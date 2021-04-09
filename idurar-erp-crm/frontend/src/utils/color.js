@@ -770,3 +770,23 @@ export default color;
     label: 'DarkRed',
     color: '#8B0000',
   },
+  },
+  {
+    value: 'lightcoral',
+    label: 'LightCoral',
+    color: '#F08080',
+  },
+  {
+    value: 'salmon',
+    label: 'Salmon',
+    color: '#FA8072',
+  },
+  {
+    value: 'darksalmon',
+    label: 'DarkSalmon',
+    color: '#E9967A',
+  },
+  {
+    value: 'lightsalmon',
+    label: 'LightSalmon',
+    color: '#FFA07A',
