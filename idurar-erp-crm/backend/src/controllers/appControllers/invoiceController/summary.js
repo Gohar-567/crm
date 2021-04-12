@@ -247,3 +247,22 @@ module.exports = summary;
         removed: false,
 
         // date: {
+          },
+        ],
+        paymentStatusCounts: [
+          {
+            $group: {
+              _id: '$paymentStatus',
+              count: {
+                $sum: 1,
+              },
+            },
+          },
+          {
+            $project: {
+              _id: 0,
+              status: '$_id',
+              count: '$count',
+            },
+          },
+        ],
