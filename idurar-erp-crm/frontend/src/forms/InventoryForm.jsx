@@ -68,3 +68,5 @@ export default function InventoryForm() {
             required: true,
             message: 'Please input Product name!',
           },
+  );
+}
