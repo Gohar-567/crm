@@ -790,3 +790,26 @@ export default color;
     value: 'lightsalmon',
     label: 'LightSalmon',
     color: '#FFA07A',
+  },
+  {
+    value: 'yellow',
+    label: 'yellow',
+    color: '#FFD700',
+  },
+  {
+    value: 'gold',
+    label: 'Gold',
+    color: '#FFC436',
+  },
+  {
+    value: 'khaki',
+    label: 'Khaki',
+    color: '#cbcc9e',
+  },
+  {
+    value: 'darkkhaki',
+    label: 'DarkKhaki',
+    color: '#BDB76B',
+  },
+  {
+    value: 'thistle',
