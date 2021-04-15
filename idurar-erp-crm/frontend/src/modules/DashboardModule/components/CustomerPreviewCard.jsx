@@ -80,3 +80,22 @@ export default function CustomerPreviewCard({
               />
             </div>
           )}
+          <h3 style={{ color: '#333', marginBottom: 40, marginTop: 15, fontSize: 'large' }}>
+            {translate('Customers')}
+          </h3>
+
+          {isLoading ? (
+            <Spin />
+          ) : (
+            <div
+              style={{
+                display: 'grid',
+                justifyContent: 'center',
+              }}
+            >
+              <Progress type="dashboard" percent={newCustomer} size={148} />
+              <p>{translate('New Customer this Month')}</p>
+              <Divider />
+              <Statistic
+                title={translate('Active Customer')}
+                value={activeCustomer}
