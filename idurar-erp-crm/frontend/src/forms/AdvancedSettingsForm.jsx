@@ -204,3 +204,7 @@ export default function AdvancedSettingsForm({ isUpdateForm = false }) {
             name="settingValue"
             rules={[
               {
+      </Form.Item>
+    </>
+  );
+}
