@@ -168,3 +168,20 @@ export default function SearchItem({ config }) {
     setState([state + 1]);
   };
 
+      const options = {
+        q: debouncedValue,
+        fields: searchFields,
+      };
+      dispatch(crud.search({ entity, options }));
+    }
+    return () => {
+      cancel();
+    };
+  }, [debouncedValue]);
+
+  const onSearch = (searchText) => {
+    if (searchText && searchText != '') {
+      isSearching.current = true;
+      setSearching(true);
+      setOptions([]);
+      setCurrentValue(undefined);
