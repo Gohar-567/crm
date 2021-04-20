@@ -71,3 +71,18 @@ module.exports = singleStorageUpload;
         // saving file name and extension in request upload object
         req.upload = {
           fileName: _fileName,
+          fieldExt: fileExtension,
+          entity: entity,
+          fieldName: fieldName,
+          fileType: fileType,
+          filePath: filePath,
+        };
+
+        req.body[fieldName] = filePath;
+
+        cb(null, _fileName);
+      } catch (error) {
+        cb(error); // pass the error to the callback
+      }
+    },
+  });
