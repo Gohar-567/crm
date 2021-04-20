@@ -97,3 +97,5 @@ IDURAR Gratis öppen källkod erp & crm-app, baserad på "mern-stack": Node.js R
 ## Användarvänligt gränssnitt:
 
 - Designa ett intuitivt, responsivt och användarvänligt gränssnitt med hjälp av React.js och Ant Design.
+- Implementera lättanvända navigeringsmenyer, sökfunktioner och filter.
+- Se till att gränssnittet är konsekvent och visuellt tilltalande på olika enheter och skärmstorlekar.
