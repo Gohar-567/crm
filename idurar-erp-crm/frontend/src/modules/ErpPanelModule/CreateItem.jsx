@@ -196,3 +196,23 @@ function SaveForm({ form }) {
 export default function CreateItem({ config, CreateForm }) {
   const translate = useLanguage();
   const dispatch = useDispatch();
+      navigate(`/${entity.toLowerCase()}/read/${result._id}`);
+    }
+    return () => {};
+  }, [isSuccess]);
+
+  const onSubmit = (fieldsValue) => {
+    console.log('🚀 ~ onSubmit ~ fieldsValue:', fieldsValue);
+    if (fieldsValue) {
+      if (fieldsValue.items) {
+        let newList = [...fieldsValue.items];
+        newList.map((item) => {
+          item.total = calculate.multiply(item.quantity, item.price);
+        });
+        fieldsValue = {
+          ...fieldsValue,
+          items: newList,
+        };
+      }
+    }
+    dispatch(erp.create({ entity, jsonData: fieldsValue }));
