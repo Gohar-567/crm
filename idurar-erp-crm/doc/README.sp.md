@@ -169,3 +169,24 @@ IDURAR es un Código Abierto Gratuito bajo [fair-code](http://faircode.io) distr
 ## Preguntas Frecuentes sobre la Licencia: :
 
 ## Características : 
+
+<img width="1403" alt="Open Source ERP CRM" src="https://github.com/idurar/idurar-erp-crm/assets/136928179/a6712286-7ca6-4822-8902-fb7523533ee8">
+
+## Aplicación ERP/CRM de Código Abierto y Gratuito
+
+IDURAR es un ERP/CRM de Código Abierto y "Fair-Code" (Facturación/Inventario/Contabilidad/RRHH) basado en Advanced Mern Stack (Node.js/Express.js/MongoDb/React.js) con Ant Design (AntD) y Redux
+
+**Demo en Vivo** : [https://www.idurarapp.com/demo-erp-crm/](https://www.idurarapp.com/demo-erp-crm/)
+
+## Comenzando
+
+
+1.[Clona el repositorio](INSTALLATION-INSTRUCTIONS.md#step-1-clone-the-repository)
+
+
+2.[Crea tu cuenta y clúster de base de datos en MongoDB](INSTALLATION-INSTRUCTIONS.md#Step-2-Create-Your-MongoDB-Account-and-Database-Cluster)
+
+3.[Edita el archivo de entorno](INSTALLATION-INSTRUCTIONS.md#Step-3-Edit-the-Environment-File)
+
+4.[Actualiza la URI de MongoDB](INSTALLATION-INSTRUCTIONS.md#Step-4-Update-MongoDB-URI)
+
