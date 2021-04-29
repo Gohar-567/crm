@@ -315,3 +315,27 @@ export const erp = {
       });
 
       let data = await request.update({ entity, id, jsonData });
+          type: actionTypes.REQUEST_SUCCESS,
+          keyState: 'create',
+          payload: data.result,
+        });
+        dispatch({
+          type: actionTypes.CURRENT_ITEM,
+          payload: data.result,
+        });
+      } else {
+        dispatch({
+          type: actionTypes.REQUEST_FAILED,
+          keyState: 'create',
+          payload: null,
+        });
+      }
+    },
+  createInvoice:
+    ({ entity, jsonData }) =>
+    async (dispatch) => {
+      dispatch({
+        type: actionTypes.REQUEST_LOADING,
+        keyState: 'createInvoice',
+        payload: null,
+      });
